@@ -3,8 +3,8 @@
 [Karamba](http://www.karamba3d.com/) is a structural analysis environment for Rhino and Grasshopper used as one method for structural simulation. Follow the instructions below to get the tool installed.
 
 ## Step 0: Rhino + Grasshopper
-- You must have Windows installed (Windows 7 or 10 recommended, free for MIT students).
-- If you don’t already have Rhino 5 installed, [download](http://www.rhino3d.com/download/rhino/5/latest?PageSpeed=noscript) and install it. (Free for MIT students by choosing a floating license and writing `arch-zoo.mit.edu` in the ZOO server name field)
+- You must have Windows installed (Windows 7 or 10 recommended, free for MIT students). Mac users, the best way to go is probably to use a virtual machine using [VMware](http://kb.mit.edu/confluence/display/istcontrib/Create+a+Virtual+Machine+in+VMware+Fusion+8+for+Mac) or parallels. Grasshopper for mac is a WIP, and does not work with Karamba.
+- If you don’t already have Rhino 5 installed, [download](http://www.rhino3d.com/download/rhino/5/latest?PageSpeed=noscript) and install it. (Free for MIT students on CRON-controlled machines, contact CRON for details.)
 - If you don’t already have Grasshopper installed, [download](http://www.grasshopper3d.com/page/download-1) and install it. (free for all use)
 
 ## Step 1: Download and install Karamba files
@@ -17,7 +17,7 @@
 - Decide between metric and imperial units. This can be changed after installation, but it’s easiest if you make the right decision at installation time. If you choose metric, you must model your geometry in meters, and if imperial, feet.
 
 ## Step 2: Install the Karamba floating license in Rhino (MIT students only)
-- Download the file [Karamba_1_x_x.rhp](https://www.dropbox.com/s/m80h9314xofu3ku/Karamba_1_x_x.rhp?dl=1) to `C:\Program Files\Rhinoceros 5 (64-bit)\Plug-Ins`. 
+- Download the file [Karamba_1_x_x.rhp](https://www.dropbox.com/s/m80h9314xofu3ku/Karamba_1_x_x.rhp?dl=1) to `C:\Program Files\Rhinoceros 5 (64-bit)\Plug-Ins`. You need to be logged in to your MIT Dropbox account to access this file.
 - Double-click on the file to open it. Rhino will open and you should get a message in the command line saying that you have a license. If prompted for license information, select "Use Zoo" and give the server name `arch-zoo.mit.edu`.
 - Optional: add the command `karamba` to the startup config of Rhino (otherwise you will need to type it every time you want to use Karamba, **before** loading Grasshopper). To do this, go to Tools > Options > General, and type karamba in the box labeled “Run these commands every time Rhino starts.”
 

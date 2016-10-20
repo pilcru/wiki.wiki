@@ -5,6 +5,8 @@ Scipy suffers from the same limitations. On top of that, the only packages avail
 
 Things might change with the next major release of Rhino, if something better than IronPython is used, but not before that.
 
+**To use Python in GH, you need [ghpython](http://www.food4rhino.com/project/ghpython?ufh). Rhino has python out of the box.**
+
 ##Installation
 If you still want to do that, this is how I did it: (it's mostly adapted from https://stevebaer.wordpress.com/2011/06/27/numpy-and-scipy-in-rhinopython/)
 

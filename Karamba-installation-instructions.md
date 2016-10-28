@@ -10,7 +10,7 @@
 ## Step 1: Download and install Karamba files
 - If you had Karamba installed before, uninstall it and search your computer for all Karamba*.rhp files in `C:\Program Files\Rhinoceros 5 (64-bit)\Plug-Ins` and delete them. It is important that you remove each instance or the license will not be able to connect properly.
 - Locate your existing Rhino 5 Plug-ins folder – the path should be something like `C:\Program Files\Rhinoceros 5 (64-bit)\Plug-ins`. It is important to note the exact path (for example, “...\Rhinoceros 5...” vs. “...\Rhinoceros 5.0...”). Copy the path to your clipboard.
-- Download [Karamba version 1.1.0](http://www.food4rhino.com/project/karamba). You probably want the 64 bit version. Do not use version 1.2.1 if you want the MIT license, as the license server as not been updated to it yet (2016-09-07).
+- Download [Karamba version 1.2.2](http://www.food4rhino.com/project/karamba). You probably want the 64 bit version. Do not use version 1.2.1 if you want the MIT license, as the license server does not work with it.
 - Double click the karamba.msi file to run the installer.
 - Choose “professional/student” instead of the “free” version when asked,  if you want to use the MIT license.
 - At the screen that asks you for the installation location, be sure that the selected path matches the existing Rhino 5 plug-in folder path (copied to the clipboard) **exactly** (the default is wrong for most people).

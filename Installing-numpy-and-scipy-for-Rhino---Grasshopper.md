@@ -14,10 +14,11 @@ If you still want to do that, this is how I did it: (it's mostly adapted from ht
 2. Register with [Enthought](https://store.enthought.com/accounts/login/), and login
 3. Download to some folder ironpkg-1.0.0-1.egg, numpy-2.0.0-1.egg and scipy-1.0.0-2.egg from their [repo](https://store.enthought.com/repo/.iron/eggs/) -- if you are not logged in it will say "page not found"
 4. Download [IronPython_numpy_scipy.py](https://github.mit.edu/gist/pcuvil/0b06fbb1b9ff263b7baf#file-ironpython_numpy_scipy-py) (right-click on "raw", top-right corner, and "Save as") to the same folder
-5. Open a command line in that folder. (Open the start menu, type `cmd.exe` and press enter. Then in the command, type something like `cd %HOMEPATH%/Downloads`, if you downloaded to your Downloads folder.)
+5. Open a command line in that folder. (Open the start menu, type `cmd.exe` and press enter. Then in the command, type something like `cd %HOMEPATH%/Downloads`, if you downloaded to your Downloads folder.) On Windows 10, you need an administrative command line: type `cmd.exe` in the start menu, right-click and select `Run as administrator`.
 6. Run the command
 
     `"C:\Program Files (x86)\IronPython 2.7\ipy.exe" IronPython_numpy_scipy.py`
+
 7. In Rhino 32 bit, run `_EditPythonScript`, go to Tools/Options, and:
     1. in the "Files" tab, add `C:\Program Files (x86)\IronPython 2.7\DLLs` and `C:\Program Files (x86)\IronPython 2.7\Lib\site-packages` to the search paths
     2. in the "Script Engine" tab, activate the "frames enabled" option

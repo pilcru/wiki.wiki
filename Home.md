@@ -1,1 +1,1 @@
-**Moved to https://pcuvil.scripts.mit.edu/dswiki/index.php?title=Main_Page.**
+**Moved to https://pcuvil.scripts.mit.edu/dswiki/Main_Page.**
